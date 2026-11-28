@@ -21,7 +21,6 @@ p6df::modules::graphql::deps() {
 ######################################################################
 p6df::modules::graphql::external::brews() {
 
-  p6df::core::homebrew::cli::brew::install --cask graphiql
 
   p6_return_void
 }
