@@ -17,7 +17,7 @@
 
 ## Summary
 
-TODO: Add a short summary of this module.
+Installs the GraphQL and GraphQL syntax VS Code extensions for GraphQL.
 
 ## Contributing
 

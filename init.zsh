@@ -1,4 +1,5 @@
 # shellcheck shell=bash
+# Summary: Installs the GraphQL and GraphQL syntax VS Code extensions for GraphQL.
 ######################################################################
 #<
 #
